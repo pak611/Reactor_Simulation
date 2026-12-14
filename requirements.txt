@@ -1,0 +1,4 @@
+numpy==2.2.6
+matplotlib
+openpyxl
+ipykernel

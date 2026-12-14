@@ -1,0 +1,17 @@
+&screen
+ ! One-pump steady operating point. Experimental flow converted at rho=996 kg/m3.
+ power0=9.4e6, flow0=308.62443333333334, inlet=27.44, pool0=26.7, tower=20.09,
+ ! Table 16 pump estimate: eta*P/Q0; speed half-time I*omega0**2/P (not a stop time).
+ head0=254576.29245815816, inertial_rundown=.true., rundown=12.054870240415797,
+ ! Simultaneous SCRAM; assumed 1 s deposition ramp and long-irradiation surrogate tail.
+ rod_start=0, rod_end=1, decay_fraction=.066, duration=1077, n=8, dt=.25,
+ ! 0.8 m active core plus equivalent 3.455 m chimney above it; Table 14 pool and inlet ID.
+ core_length=.8, height=4.255, riser_area=.21437, pool_volume=196,
+ core_area=.14, dh=.0052, pump_length=20, pump_area=.07793113, flap_length=6.74, flap_area=.07793113,
+ shared_loss_fraction=.35, flap_loss=.16, cracking_pa=15,
+ ! Lumped active primary inventory incl. piping and exchanger; assumed secondary stop.
+ cooled_return=.true., return_volume=2.0, secondary_stop=12,
+ rho=996, cp=4180, nu=8.5e-7, conductivity=.613, beta=.00029,
+ fuel_capacity=300000, wall_capacity=120000, fuel_wall_ua=1.8e6, film_factor=1,
+ hot_fraction=.02, hot_power_factor=1.35, hot_flow_factor=.80, axial_shape=.45
+/

@@ -1,0 +1,12 @@
+{
+  "description": "One-pump ETRR-2 loss-of-flow experiment, IAEA experimental report section 1.3 and Tables 3-4. Measurement reference, not a runnable Fortran input.",
+  "workbook": "Experimental_Data/Experimental Results - LOFA experiment inputs and results.xlsx",
+  "scram_workbook_s": 23,
+  "end_workbook_s": 1100,
+  "observed_flap_open_after_trip_s": 46,
+  "pretrip_power_MW": 9.4,
+  "initial_pool_C": 26.7,
+  "initial_tower_outlet_C": 20.09,
+  "initial_interconnection_flow_m3_h": 22.98,
+  "secondary_fraction_per_exchanger": 0.4566
+}

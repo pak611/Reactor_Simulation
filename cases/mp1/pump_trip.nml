@@ -1,0 +1,13 @@
+&screen
+ power0=25e6, flow0=867.8786852534942, head0=250e3, inlet=45, height=5, rundown=20,
+ rod_start=8, rod_end=12, duration=360,
+ core_length=.84, core_area=.14, dh=.005, riser_area=.21437, pool_volume=190,
+ takeoff_z=2.7091172214, interconnection_m3_h=65.01340092179693, exchange_loss=2,
+ cooled_return=.true., return_volume=5.66, pool0=45, tower=37.65, secondary_kg_s=850,
+ pump_length=14, pump_area=.14, flap_length=5, flap_area=.10,
+ shared_loss_fraction=.35, flap_loss=.16, cracking_pa=15,
+ rho=990, cp=4180, nu=6.1e-7, conductivity=.64, beta=.00044,
+ fuel_capacity=300000, wall_capacity=120000, fuel_wall_ua=1.8e6, film_factor=1,
+ hot_fraction=.02, hot_power_factor=1.35, hot_flow_factor=.80, axial_shape=.45,
+ decay_fraction=.066, n=8, dt=.25
+/

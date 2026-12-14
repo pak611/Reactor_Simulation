@@ -1,0 +1,9 @@
+&hot_channel
+ ! Exercise values: local peak heat rate, clad OD, mass flux, inlet temperature and depth at peak.
+ peak_w_m=30000, od_m=.012, mass_flux=2700, inlet_c=45, peak_depth_m=7,
+ ! Screening assumptions for one interior square cell; dimensions in m, pressure deviation in Pa.
+ pitch_m=.015, length_m=1.6, pressure_offset_pa=0, intervals=160,
+ fuel_radius_m=.0053, clad_inner_radius_m=.0054,
+ ! Effective fuel and clad conductivity [W/(m K)], mean-radius gap conductance [W/(m2 K)].
+ fuel_k=3, clad_k=16, gap_h=5000, film_factor=1
+/

@@ -1,0 +1,5 @@
+&hot_channel
+ ! Scenario, not measured tolerances: +5% local power, -10% flow, -5 kPa local pressure.
+ peak_w_m=31500, mass_flux=2430, pressure_offset_pa=-5000,
+ film_factor=.90, fuel_k=2.5, gap_h=3000
+/
